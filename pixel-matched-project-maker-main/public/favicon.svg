@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="taskflow" x1="5" y1="4" x2="43" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4168ee" />
+      <stop offset="1" stop-color="#9c54d4" />
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="14" fill="url(#taskflow)" />
+  <path d="M16 15h18M16 24h18M16 33h11" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="3" />
+  <path d="m9 15 1.7 1.7L13.5 14M9 24l1.7 1.7 2.8-2.7M9 33l1.7 1.7 2.8-2.7" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" />
+</svg>
